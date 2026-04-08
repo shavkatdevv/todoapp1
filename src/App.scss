@@ -1,0 +1,30 @@
+.App {
+  min-height: 100vh;
+  background-image: linear-gradient(
+    to right top,
+    #d16ba5,
+    #c777b9,
+    #5ffbf1
+  );
+
+
+.tasklist {
+  li {
+    background-color: #789bed;
+  padding: 0px, 0 0 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 7px;
+
+  span {
+    flex: 1;
+  }
+  }
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+};
+}
